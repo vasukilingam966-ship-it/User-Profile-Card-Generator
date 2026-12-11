@@ -1,0 +1,8 @@
+Practice image URLs (https) you can paste into the Image URL field. They were drawn by VirtualWorks.
+
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-1.png
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-2.png
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-3.png
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-4.png
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-5.png
+https://virtualwork.in/project-files/full-stack-development/avatars/avatar-6.png
